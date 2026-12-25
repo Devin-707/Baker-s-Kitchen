@@ -1,0 +1,292 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.1.1/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-F3w7mX95PdgyTmZZMECAngseQB83DfGTowi0iMjiWaeVhAn4FJkqJByhZMI3AhiU" crossorigin="anonymous">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Fira+Sans:ital@1&display=swap" rel="stylesheet">
+    <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.5.1/jquery.min.js"></script>
+    <link rel="icon" href="images/logo.png">
+    
+    <script src="java.min.js"></script>
+    <link rel="icon" href="logo.png">
+    <link rel="stylesheet" href="css/all.css">
+    <link rel="stylesheet" href="home.css">
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="flickity.css">
+    <link rel="stylesheet" href="media.css">
+    <title>SM Bakers</title>
+</head>
+
+<body>
+
+    <section class="Navbar-Menu" id="Navbar-Menu-Id">
+        <div class="menu">
+            <div class="leftside">
+                <img src="images/logo.png" alt="logo.png">
+            </div>
+            <div class="rightside" id="rightside">
+                <nav class="Icons">
+                    <a href="#Navbar-Menu-Id" class="navicon">Home</a>
+                    <a href="#Second-sec-id" class="navicon">About Us</a>
+                    <a href="#menu-id" class="navicon">Menu</a>
+                    <a href="#Gallery-Id" class="navicon">Gallery</a>
+                    <a href="#Feedback" class="navicon">Feedback</a>
+                    <a href="#footerid" class="navicon">Contact</a>
+                    <i class="fas fa-times-circle" id="cross" onclick="Hidemenu()"></i>
+
+                    <div class="social">
+                        <li id="Border"></li>
+                        <a href="https://www.facebook.com/" target="blank"><i class="fab fa-facebook-f"></i></a>
+                        <a href="https://twitter.com" target="blank"><i class="fab fa-twitter"></i></a>
+                        <a href="https://instagram.com/" target="blank"><i class="fab fa-instagram"></i></a>
+                        <a href="file:///C:/Users/Lenovo/OneDrive/Desktop/Project-3/sweet.html" id="Sweet-Bakery">Sweet Bakery</a>
+                    </div>
+                </nav>
+            </div>
+            <div class="menubar" >
+                <div class="line" onclick="Togglebar()"></div>
+                <div class="line" onclick="Togglebar()"></div>
+                <div class="line" onclick="Togglebar()"></div>
+            </div>
+        </div>
+        <div class="heading" >
+            <h2>Welcome To Baker's Kitchen</h2>
+            <p>Your best and most delicious choice of bakery items. </p>
+            <a href="file:///C:/Users/Lenovo/OneDrive/Desktop/Project-3/feedback.html"><i class="fal fa-phone-rotary"></i>Contact Us</a>
+        </div>
+        <div class="Scroll-Arrow" id="topbutton">
+            <a href="#"><i class="fal fa-arrow-up"></i></a>
+         </div>
+    </section>
+
+    <section class="second-Sec" id="Second-sec-id">
+        <div class="container">
+            <div class="row">
+                <div class="col-lg-6 col-md-6 mx-auto second-sec">
+                    <img src="https://images.pexels.com/photos/8651023/pexels-photo-8651023.jpeg?auto=compress&cs=tinysrgb&dpr=1&w=500"class="container-fluid">
+                </div>
+                <div class="col-lg-6 col-md-6 mx-auto second-sec">
+                    <h2><span id="Welcome">Welcome to</span> Baker's Kitchen</h2>
+                    <p>Nor again is there anyone who loves or pursues or desires to obtain pain of itself, because it is
+                        pain, but because occasionally circumstances occur in which toil and pain can procure him some
+                        great pleasure. To take a trivial example, which of us ever undertakes laborious physical
+                        exercise.</p>
+                    <a href="#">About Us</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="MenuSection" id="menu-id">
+        <h1>OUR SPECIALTIES</h1>
+        <p>Fresh Bakery Items with the Finest Ingredients</p>
+        <div class="container-fluid">
+            <div class="row">
+                <div class="col-lg-3 col-md-4 col-sm-6 col-12 mx-auto Bakery-menu">
+                    <img src="https://www.bombayspices.ca/wp-content/uploads/2019/03/CRISPY-CAKE-RUSK-650G.jpg" alt=""
+                        class="container-fluid">
+                    <h3>Cake Rusk</h3>
+                    <h6>$5.00<span id="Weight"> Per Kg</span></h6>
+                    <a href="#">Order</a>
+                </div>
+                <div class="col-lg-3 col-md-4 col-sm-6 col-12 mx-auto Bakery-menu">
+                    <img src="https://ecakes.ca/wp-content/uploads/2022/08/Caramel-Crunch.jpg" alt=""
+                        class="container-fluid">
+                    <h3>Carmel Crunch cake</h3>
+                    <h6>$20.00<span id="Weight"> 2.5 Pound</span></h6>
+                    <a href="#">Order</a>
+                </div>
+                <div class="col-lg-3 col-md-4 col-sm-6 col-12 mx-auto Bakery-menu">
+
+                    <img src="https://assets.epicurious.com/photos/629e2943bfe5a759a04e933e/16:9/w_1920,c_limit/bakelicious-brownie-pan_HERO_052522_9167_VOG_final.jpg" alt=""
+                        class="container-fluid">
+                    <h3>Chewy Fudgy Brownie Cake Bucket</h3>
+                    <h6>$5.00<span id="Weight">Per Bucket</span></h6>
+                    <a href="#">Order</a>
+                </div>
+                <div class="col-lg-3 col-md-4 col-sm-6 col-12 mx-auto Bakery-menu">
+
+                    <img src="https://www.sweetestmenu.com/wp-content/uploads/2021/06/chunkywalnutchocolatecookies56aa.jpg" alt=""
+                        class="container-fluid">
+                    <h3>Chocolate and Wallnut Biscuits</h3>
+                    <h6>$35.00<span id="Weight">Per Kg</span></h6>
+                    <a href="#">Order</a>
+                </div>
+
+
+                <div class="col-lg-3 col-md-4 col-sm-6 col-12 mx-auto Bakery-menu">
+                    <img src="data:image/jpeg;base64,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" alt=""
+                        class="container-fluid">
+                    <h3>Julab Jaman (Brown)</h3>
+                    <h6>$8.00<span id="Weight"> Per Kg</span></h6>
+                    <a href="#">Order</a>
+                </div>
+
+                <div class="col-lg-3 col-md-4 col-sm-6 col-12 mx-auto Bakery-menu">
+                    <img src="data:image/jpeg;base64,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" alt=""
+                        class="container-fluid">
+                    <h3>KitKat $ MnM Molten Dessert Box</h3>
+                    <h6>$5.00<span id="Weight"> Per Box</span></h6>
+                    <a href="#">Order</a>
+                </div>
+                <div class="col-lg-3 col-md-4 col-sm-6 col-12 mx-auto Bakery-menu">
+                    <img src="https://sendgiftpakistan.com/blog/wp-content/uploads/2021/06/Milky-Malt-cake-2.5-lbs-from-Delizia.jpg" alt=""
+                        class="container-fluid">
+                    <h3>Milky Malt cake</h3>
+                    <h6>$15.00<span id="Weight"> 2.5 Pound</span></h6>
+                    <a href="#">Order</a>
+                </div>
+                <div class="col-lg-3 col-md-4 col-sm-6 col-12 mx-auto Bakery-menu">
+
+                    <img src="https://nimkos.com/wp-content/uploads/2023/04/Mix-Nimco.jpg" alt=""
+                        class="container-fluid">
+                    <h3>Mix Nimco</h3>
+                    <h6>$2.00<span id="Weight"> Per Pack</span></h6>
+                    <a href="#">Order</a>
+                </div>
+
+
+                <div class="col-lg-3 col-md-4 col-sm-6 col-12 mx-auto Bakery-menu">
+                    <img src="https://images.unsplash.com/photo-1584796101179-52cfea2e6f52?ixlib=rb-4.0.3&ixid=MnwxMjA3fDB8MHxzZWFyY2h8NXx8bG9hZiUyMG9mJTIwYnJlYWR8ZW58MHx8MHx8&w=1000&q=80" alt=""
+                        class="container-fluid">
+                    <h3>Fresh Bread</h3>
+                    <h6>$2.00<span id="Weight"> Per Pack</span></h6>
+                    <a href="#">Order</a>
+                </div>
+
+                <div class="col-lg-3 col-md-4 col-sm-6 col-12 mx-auto Bakery-menu">
+                    <img src="https://s.marketwatch.com/public/resources/images/MW-BS913_butter_MG_20140120151235.jpg"
+                        alt="" class="container-fluid">
+                    <h3>Pure Butter</h3>
+                    <h6>$50.00<span id="Weight"> Per Kg</span></h6>
+                    <a href="#">Order</a>
+                </div>
+
+                <div class="col-lg-3 col-md-4 col-sm-6 col-12 mx-auto Bakery-menu">
+                    <img src=" https://cdn.britannica.com/94/151894-050-F72A5317/Brown-eggs.jpg" alt=""
+                        class="container-fluid">
+                    <h3>Desi Eggs</h3>
+                    <h6>$4.00<span id="Weight"> per Dozen</span></h6>
+                    <a href="#">Order</a>
+                </div>
+
+                <div class="col-lg-3 col-md-4 col-sm-6 col-12 mx-auto Bakery-menu">
+                    <img src="https://c4.wallpaperflare.com/wallpaper/319/276/863/cheese-milk-cheese-milk-wallpaper-preview.jpg" alt="" class="container-fluid">
+                    <h3>Organic Milk</h3>
+                    <h6>$5.00<span id="Weight"> Per liter</span></h6>
+                    <a href="#">Order</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="Gallery" id="Gallery-Id">
+        <h1>Gallery</h1>
+        <p>Check out our new set of menus on desserts and sweets & much more!</p>
+
+        <div class="main-carousel" data-flickity='{ "cellAlign": "left", "contain": true }'>
+           
+            <div class="carousel-cell">
+            <img src="https://images.unsplash.com/photo-1605807646983-377bc5a76493?ixlib=rb-1.2.1&ixid=MnwxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8&auto=format&fit=crop&w=1000&q=80">
+            <a href="#">Ice Cake</a>
+           
+            </div>
+           
+            <div class="carousel-cell">
+            <img src="https://media.istockphoto.com/photos/indian-sweets-in-a-plate-includes-gulab-jamun-rasgulla-kaju-katli-picture-id1054228718?k=20&m=1054228718&s=612x612&w=0&h=OFcioOdcbacinr2F7M0hULoAr3egWnU_BIt5XLmznf0=">
+                <a href="#">Sweets</a>
+              
+            </div>
+           
+            <div class="carousel-cell">
+            <img src="https://images.unsplash.com/photo-1558961363-fa8fdf82db35?ixid=MnwxMjA3fDB8MHxzZWFyY2h8Mnx8Y29va3l8ZW58MHx8MHx8&ixlib=rb-1.2.1&w=1000&q=80">
+                <a href="#">Biscuits</a>
+               
+            </div>
+           
+            <div class="carousel-cell">
+            <img src="https://w0.peakpx.com/wallpaper/754/603/HD-wallpaper-chocolate-ice-cream-close-up-sweets-ice-cream-balls-ice-cream.jpg">
+                <a href="#">Ice Cream</a>
+               
+            </div>
+            <div class="carousel-cell">
+            <img src="https://c4.wallpaperflare.com/wallpaper/317/423/666/chocolate-4k-hd-pc-download-wallpaper-preview.jpg">
+                <a href="#">Chocolate</a>
+               
+            </div>
+        </div>
+</section>
+
+<section class="Feedback" id="Feedback">
+    <h1>Feedback</h1>
+    <p>Leave us with your comments and responses in terms of our services.</p>
+    <div class="feedback-background">
+            <div class="center-heading">
+            <p>Have feedback about our products or service<br> Please contact Baker's Kitchen directly</p>
+            <a href="file:///C:/Users/Lenovo/OneDrive/Desktop/Project-3/feedback.html">Send Feedback Now</a>   
+            </div> 
+    </div>
+</section>
+
+
+<section class="footer" id="footerid">
+    <div class="container">
+        <div class="row">
+            <div class="col-lg-4 col-md-4 col-12 mx-auto">
+                <h3>About Us</h3>
+                <p>Approved by the National Food agency and awarded the best bakery of the year thrice in 2020, 2021 and 2022 & made to the very highest standards of hygiene & healthfulness, our age-old virtues of quality & good service intact,<br><br><b>Baker's Kitchen</b> is now reinventing the art of baking with the same tender loving care that has earned us your trust.</p>
+                <hr class="w-25 mx-auto text-dark">
+                <a href="https://www.facebook.com/" target="blank"><i class="fab fa-facebook-f"></i></a>
+                <a href="https://twitter.com" target="blank"><i class="fab fa-twitter"></i></a>
+                <a href="https://gmail.google.com" target="blank"><i class="fab fa-google-plus-g"></i></a>
+                <a href="https://www.pinterest.com/" target="blank"><i class="fab fa-pinterest"></i></a>
+                <a href="https://instagram.com/" target="blank"><i class="fab fa-instagram"></i></a>
+            </div>
+            <div class="col-lg-4 col-md-4 col-12 mx-auto">
+                <h3>Contact Us</h3>
+                <p>Bouddha,  Kathmandu 44600,  Kathmandu,  Bagmati Province,  Nepal</p>
+                <hr class="w-25 mx-auto text-dark">
+                <p>Hours: Opens 8-AM To 10-PM <br>
+                    Monday to Monday <br>
+                Phone: (9843126455), (01-4420224)</p>      
+            </div>
+            <div class="col-lg-4 col-md-4 col-12 mx-auto">
+                <h3>Location</h3>
+                <iframe src="https://www.google.com/maps/embed?pb=!1m14!1m8!1m3!1d14485.08557107192!2d67.123408!3d24.8203909!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0x23320c2fdcb48428!2sAptech%20Learning%20Korangi!5e0!3m2!1sen!2s!4v1633338566993!5m2!1sen!2s"  height="200" style="border:0;" allowfullscreen="" loading="lazy" class="container-fluid"></iframe>
+            </div>
+        </div>
+    </div>
+    <hr class="w-50 mt-5 mx-auto text-dark">
+    <div class="container last-footer" >
+        <div class="row">
+            <div class="col-lg-4 col-md-4 col-12 mx-auto Copyright">
+                <h4 id="last-logo">Baker's kitchen</h4>
+            </div>
+            <div class="col-lg-4 col-md-4 col-12 mx-auto Copyright">
+                <h4><span id="Name">Baker's kitchen</span> © Privacy Policy</h4>
+            </div>
+            <div class="col-lg-4 col-md-4 col-12 mx-auto Copyright">
+                <h4>Design & Developed by <span id="Name">Devin Hamal</span></h3>
+            </div>
+        </div>
+    </div>
+</section>
+
+    
+    <script src="script.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/@popperjs/core@2.9.3/dist/umd/popper.min.js"
+        integrity="sha384-W8fXfP3gkOKtndU4JGtKDvXbO53Wy8SZCQHczT5FMiiqmQfUpWbYdTil/SxwZgAN"
+        crossorigin="anonymous"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.1.1/dist/js/bootstrap.min.js"
+        integrity="sha384-skAcpIdS7UcVUC05LJ9Dxay8AXcDYfBJqt1CJ85S/CFujBsIzCIv+l9liuYLaMQ/"
+        crossorigin="anonymous"></script>
+</body>
+
+</html>
